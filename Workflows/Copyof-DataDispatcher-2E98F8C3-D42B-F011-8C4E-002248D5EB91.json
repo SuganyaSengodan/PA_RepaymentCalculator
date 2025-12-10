@@ -1,0 +1,146 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_excelonlinebusiness": {
+        "runtimeSource": "invoker",
+        "connection": {
+          "connectionReferenceLogicalName": "ss_sharedexcelonlinebusiness_671b4"
+        },
+        "api": {
+          "name": "shared_excelonlinebusiness"
+        }
+      },
+      "shared_commondataserviceforapps": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "ss_sharedcommondataserviceforapps_58322"
+        },
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        }
+      },
+      "triggers": {
+        "manual": {
+          "metadata": {
+            "operationMetadataId": "ba7edce3-790a-4e30-af4b-6ba98e07eae2"
+          },
+          "type": "Request",
+          "kind": "Button",
+          "inputs": {
+            "schema": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        }
+      },
+      "actions": {
+        "List_rows_present_in_a_table": {
+          "runAfter": {},
+          "metadata": {
+            "01CKZXTRAJCH5SCOT7BFGIUUOYTQV6A32Y": "/Documents/POC/RepaymentDetailsQueue.xlsx",
+            "operationMetadataId": "8a502bd5-e029-4040-9abf-79aca17093fb",
+            "tableId": "{176EBDDA-18DB-46D4-AFB3-C31085E70E64}"
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_excelonlinebusiness",
+              "connectionName": "shared_excelonlinebusiness",
+              "operationId": "GetItems"
+            },
+            "parameters": {
+              "source": "me",
+              "drive": "b!cH0OTxjmwkuS-PUkdupgsDvMGmyDJvpNgRJ2z8CZW_MTOMVRaB_dSr9xxfpEZtoP",
+              "file": "01CKZXTRAJCH5SCOT7BFGIUUOYTQV6A32Y",
+              "table": "{176EBDDA-18DB-46D4-AFB3-C31085E70E64}",
+              "$filter": "Status ne ''"
+            },
+            "authentication": {
+              "value": "@json(decodeBase64(triggerOutputs().headers['X-MS-APIM-Tokens']))['$ConnectionKey']",
+              "type": "Raw"
+            }
+          }
+        },
+        "Apply_to_each": {
+          "foreach": "@outputs('List_rows_present_in_a_table')?['body/value']",
+          "actions": {
+            "Condition": {
+              "actions": {
+                "Add_a_new_row_2": {
+                  "runAfter": {},
+                  "metadata": {
+                    "operationMetadataId": "86be1afc-36d5-402f-ae85-dcfef5d906d1"
+                  },
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "host": {
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                      "connectionName": "shared_commondataserviceforapps",
+                      "operationId": "CreateRecord"
+                    },
+                    "parameters": {
+                      "entityName": "workqueueitems",
+                      "item/name": "@items('Apply_to_each')?['Loan ID']",
+                      "item/workqueueid@odata.bind": "/workqueues(5104a9e4-a10e-f011-998a-002248d5eb91)",
+                      "item/input": "{\"Loan ID\":\"@{items('Apply_to_each')?['Loan ID']}\",\"Loan Amount\":\"@{items('Apply_to_each')?['Loan Amount']}\",\"Repayment Freq\":\"@{items('Apply_to_each')?['Repayment Freq']}\",\"Loan Term\":\"@{items('Apply_to_each')?['Loan Term']}\",\"Status\":\"@{items('Apply_to_each')?['Status']}\",\"WorkQueueKey\":\"@{items('Apply_to_each')?['WorkQueueKey']}\"}",
+                      "item/statecode": 0
+                    },
+                    "authentication": "@parameters('$authentication')"
+                  }
+                }
+              },
+              "runAfter": {},
+              "expression": {
+                "and": [
+                  {
+                    "equals": [
+                      "@items('Apply_to_each')?['Loan Payment']",
+                      ""
+                    ]
+                  },
+                  {
+                    "equals": [
+                      "@items('Apply_to_each')?['Status']",
+                      "New"
+                    ]
+                  }
+                ]
+              },
+              "metadata": {
+                "operationMetadataId": "1f75c49c-4741-4d7c-b350-a636b4faa3a1"
+              },
+              "type": "If"
+            }
+          },
+          "runAfter": {
+            "List_rows_present_in_a_table": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "f3bfaae3-6fd5-4ef9-9d4f-fd4684893ef7"
+          },
+          "type": "Foreach"
+        }
+      }
+    },
+    "templateName": null
+  },
+  "schemaVersion": "1.0.0.0"
+}

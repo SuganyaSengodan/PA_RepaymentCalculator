@@ -1,0 +1,12 @@
+<desktopflowbinary desktopflowbinaryid="1c9989e6-d42b-f011-8c4e-002248d5eb91">
+  <data mimetype="application/octet-stream">DependenciesFile_2370a233-dc0d-46ac-b297-eaf795adfd3e.json</data>
+  <iscustomizable>1</iscustomizable>
+  <name>Desktop flow dependencies file</name>
+  <process>
+    <workflowid>009989e6-d42b-f011-8c4e-002248d5eb91</workflowid>
+  </process>
+  <reference>flow.dependencies</reference>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <type>DependenciesFile</type>
+</desktopflowbinary>

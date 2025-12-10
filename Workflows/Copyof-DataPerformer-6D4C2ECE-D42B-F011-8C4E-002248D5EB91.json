@@ -1,0 +1,102 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_uiflow": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "ss_shareduiflow_fca02"
+        },
+        "api": {
+          "name": "shared_uiflow"
+        }
+      },
+      "shared_commondataserviceforapps": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "ss_sharedcommondataserviceforapps_47517"
+        },
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "undefined",
+      "parameters": {
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        }
+      },
+      "triggers": {
+        "When_a_row_is_added,_modified_or_deleted": {
+          "metadata": {
+            "operationMetadataId": "27243d5e-da5c-4b6a-b418-7274b22804a4"
+          },
+          "type": "OpenApiConnectionWebhook",
+          "inputs": {
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "SubscribeWebhookTrigger"
+            },
+            "parameters": {
+              "subscriptionRequest/message": 7,
+              "subscriptionRequest/entityname": "workqueueitem",
+              "subscriptionRequest/scope": 4
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      },
+      "actions": {
+        "Initialize_variable-WorkQueueID": {
+          "runAfter": {},
+          "metadata": {
+            "operationMetadataId": "d288f4a3-0877-4319-bdc9-4f9fc9157067"
+          },
+          "type": "InitializeVariable",
+          "inputs": {
+            "variables": [
+              {
+                "name": "WorkQueueID",
+                "type": "string",
+                "value": "5104a9e4-a10e-f011-998a-002248d5eb91"
+              }
+            ]
+          }
+        },
+        "Run_a_flow_built_with_Power_Automate_for_desktop_2": {
+          "runAfter": {
+            "Initialize_variable-WorkQueueID": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "a8b81a2b-95e8-4ffc-85c9-6d755f6b7ab8"
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_uiflow",
+              "connectionName": "shared_uiflow",
+              "operationId": "RunUIFlow_V2"
+            },
+            "parameters": {
+              "uiFlowId": "b969bbba-ce4d-4817-9eb4-ff61da86645c",
+              "runMode": "attended"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      }
+    },
+    "templateName": null
+  },
+  "schemaVersion": "1.0.0.0"
+}

@@ -1,0 +1,12 @@
+<desktopflowbinary desktopflowbinaryid="099989e6-d42b-f011-8c4e-002248d5eb91">
+  <data mimetype="application/octet-stream">ControlRepositoryImageSelectorFile_f001b7a8-1229-4cb6-9564-17cc21f9cebd.png</data>
+  <iscustomizable>1</iscustomizable>
+  <name>Desktop flow ui element image-based selector</name>
+  <process>
+    <workflowid>009989e6-d42b-f011-8c4e-002248d5eb91</workflowid>
+  </process>
+  <reference>controlRepo-selector\d5f9c02a-de56-47f3-bd46-b642b10cdf38.png</reference>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <type>ControlRepositoryImageSelectorFile</type>
+</desktopflowbinary>

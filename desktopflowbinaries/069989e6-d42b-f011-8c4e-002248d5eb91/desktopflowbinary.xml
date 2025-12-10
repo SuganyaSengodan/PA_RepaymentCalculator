@@ -1,0 +1,12 @@
+<desktopflowbinary desktopflowbinaryid="069989e6-d42b-f011-8c4e-002248d5eb91">
+  <data mimetype="application/octet-stream">ManifestFile_946dbd6c-c447-49ae-b44a-11dd5fc4afe8.json</data>
+  <iscustomizable>1</iscustomizable>
+  <name>Desktop flow manifest file</name>
+  <process>
+    <workflowid>009989e6-d42b-f011-8c4e-002248d5eb91</workflowid>
+  </process>
+  <reference>flow.manifest</reference>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <type>ManifestFile</type>
+</desktopflowbinary>

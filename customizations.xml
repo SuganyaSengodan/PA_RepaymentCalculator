@@ -1,0 +1,131 @@
+<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.25113.142" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.25113.00142">
+  <Entities></Entities>
+  <Roles></Roles>
+  <Workflows>
+    <Workflow WorkflowId="{2e98f8c3-d42b-f011-8c4e-002248d5eb91}" Name="Copy of - DataDispatcher">
+      <JsonFileName>/Workflows/Copyof-DataDispatcher-2E98F8C3-D42B-F011-8C4E-002248D5EB91.json</JsonFileName>
+      <Type>1</Type>
+      <Subprocess>0</Subprocess>
+      <Category>5</Category>
+      <Mode>0</Mode>
+      <Scope>4</Scope>
+      <OnDemand>0</OnDemand>
+      <TriggerOnCreate>0</TriggerOnCreate>
+      <TriggerOnDelete>0</TriggerOnDelete>
+      <AsyncAutodelete>0</AsyncAutodelete>
+      <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+      <StateCode>1</StateCode>
+      <StatusCode>2</StatusCode>
+      <RunAs>1</RunAs>
+      <IsTransacted>1</IsTransacted>
+      <IntroducedVersion>1.0</IntroducedVersion>
+      <IsCustomizable>1</IsCustomizable>
+      <BusinessProcessType>0</BusinessProcessType>
+      <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+      <ModernFlowType>0</ModernFlowType>
+      <PrimaryEntity>none</PrimaryEntity>
+      <LocalizedNames>
+        <LocalizedName languagecode="1033" description="Copy of - DataDispatcher" />
+      </LocalizedNames>
+    </Workflow>
+    <Workflow WorkflowId="{6d4c2ece-d42b-f011-8c4e-002248d5eb91}" Name="Copy of - DataPerformer">
+      <JsonFileName>/Workflows/Copyof-DataPerformer-6D4C2ECE-D42B-F011-8C4E-002248D5EB91.json</JsonFileName>
+      <Type>1</Type>
+      <Subprocess>0</Subprocess>
+      <Category>5</Category>
+      <Mode>0</Mode>
+      <Scope>4</Scope>
+      <OnDemand>0</OnDemand>
+      <TriggerOnCreate>0</TriggerOnCreate>
+      <TriggerOnDelete>0</TriggerOnDelete>
+      <AsyncAutodelete>0</AsyncAutodelete>
+      <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+      <StateCode>0</StateCode>
+      <StatusCode>1</StatusCode>
+      <RunAs>1</RunAs>
+      <IsTransacted>1</IsTransacted>
+      <IntroducedVersion>1.0</IntroducedVersion>
+      <IsCustomizable>1</IsCustomizable>
+      <BusinessProcessType>0</BusinessProcessType>
+      <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+      <ModernFlowType>0</ModernFlowType>
+      <PrimaryEntity>none</PrimaryEntity>
+      <LocalizedNames>
+        <LocalizedName languagecode="1033" description="Copy of - DataPerformer" />
+      </LocalizedNames>
+    </Workflow>
+    <Workflow WorkflowId="{24ba6bd7-d42b-f011-8c4e-002248d5eb91}" Name="Copy of - RepaymentQueueMonitor">
+      <JsonFileName>/Workflows/Copyof-RepaymentQueueMonitor-24BA6BD7-D42B-F011-8C4E-002248D5EB91.json</JsonFileName>
+      <Type>1</Type>
+      <Subprocess>0</Subprocess>
+      <Category>5</Category>
+      <Mode>0</Mode>
+      <Scope>4</Scope>
+      <OnDemand>0</OnDemand>
+      <TriggerOnCreate>0</TriggerOnCreate>
+      <TriggerOnDelete>0</TriggerOnDelete>
+      <AsyncAutodelete>0</AsyncAutodelete>
+      <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+      <StateCode>0</StateCode>
+      <StatusCode>1</StatusCode>
+      <RunAs>1</RunAs>
+      <IsTransacted>1</IsTransacted>
+      <IntroducedVersion>1.0</IntroducedVersion>
+      <IsCustomizable>1</IsCustomizable>
+      <BusinessProcessType>0</BusinessProcessType>
+      <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+      <ModernFlowType>0</ModernFlowType>
+      <PrimaryEntity>none</PrimaryEntity>
+      <LocalizedNames>
+        <LocalizedName languagecode="1033" description="Copy of - RepaymentQueueMonitor" />
+      </LocalizedNames>
+    </Workflow>
+    <Workflow WorkflowId="{009989e6-d42b-f011-8c4e-002248d5eb91}" Name="Copy of - WestpacCalculator">
+      <JsonFileName>/Workflows/Copyof-WestpacCalculator-009989E6-D42B-F011-8C4E-002248D5EB91.json</JsonFileName>
+      <Type>1</Type>
+      <Subprocess>0</Subprocess>
+      <Category>6</Category>
+      <Mode>0</Mode>
+      <Scope>4</Scope>
+      <OnDemand>0</OnDemand>
+      <TriggerOnCreate>0</TriggerOnCreate>
+      <TriggerOnDelete>0</TriggerOnDelete>
+      <AsyncAutodelete>0</AsyncAutodelete>
+      <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+      <StateCode>1</StateCode>
+      <StatusCode>2</StatusCode>
+      <RunAs>1</RunAs>
+      <IsTransacted>1</IsTransacted>
+      <IntroducedVersion>1.0</IntroducedVersion>
+      <IsCustomizable>1</IsCustomizable>
+      <BusinessProcessType>0</BusinessProcessType>
+      <UIFlowType>2</UIFlowType>
+      <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+      <ModernFlowType>0</ModernFlowType>
+      <Metadata>{"clientversion":"2.54.00293.25065","isvalid":true,"$schema":"https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#","schemaVersion":"ROBIN_20211012","containsActiveConnections":false,"containsGptPredictActions":false,"containsActiveCopilotActions":false,"containsActiveWorkQueuesActions":true,"containsActiveLogMessageActions":false,"containsActiveCredentialsActions":false,"multipleRequestsState":0,"scriptType":0,"disableScreenshotCaptureOnError":false,"missingUiElementRepairType":null,"flowTimeout":null}</Metadata>
+      <Inputs>{"schema":null}</Inputs>
+      <Outputs>{"schema":null}</Outputs>
+      <Dependencies>{"childFlows":[],"workQueues":["5104a9e4-a10e-f011-998a-002248d5eb91"],"environmentVariables":[],"requiredBinaries":["069989e6-d42b-f011-8c4e-002248d5eb91","119989e6-d42b-f011-8c4e-002248d5eb91","1c9989e6-d42b-f011-8c4e-002248d5eb91","229989e6-d42b-f011-8c4e-002248d5eb91"]}</Dependencies>
+      <ConnectionReferences>[]</ConnectionReferences>
+      <Definition>"@@ConnectionString: ''\r\n@@Type: 'Local'\r\n@@DesktopType: 'local'\r\n@@DisplayName: 'Local computer'\r\nIMPORT 'controlRepo.appmask' AS appmask\r\nIMPORT 'imageRepo.imgrepo' AS imgrepo\r\n@SENSITIVE: []\r\n**REGION Testing\r\nDISABLE SET MaxLoanAmount TO 2000000\r\nDISABLE SET URL TO $'''https://www.westpac.com.au/personal-banking/home-loans/calculator/mortgage-repayment/'''\r\nDISABLE SET LogDir TO $'''C:\\\\Users\\\\2371644\\\\OneDrive - Cognizant\\\\Documents\\\\POC\\\\WestpacCalcLogs'''\r\n**ENDREGION\r\n**REGION Initialization\r\nCALL Config\r\nSET WorkFlowName TO $'''WestpacCalculator'''\r\nSET LogList TO ['Main', '1', 'Workflow Starts']\r\nCALL WriteToLog\r\n**ENDREGION\r\n**REGION Queue Processing\r\n@@'InputSummaryValue:WORKQUEUE': 'Repayment Work Queue'\r\nLOOP WHILE (WorkQueues.ProcessWorkQueueItem.ProcessWorkQueueItem WorkQueue: $'''5104a9e4-a10e-f011-998a-002248d5eb91''' WorkQueueItem=&gt; WorkQueueItem)\r\n    **REGION Launch Browser\r\n    SET SystemException TO $'''%''%'''\r\n    SET RepaymentValue TO $'''%''%'''\r\n    SET LogList TO ['Main', '2', 'Launch Browser']\r\n    CALL WriteToLog\r\n    IF (UIAutomation.IfWindowContains.WindowContainsElement Element: appmask['Pane \\'Mortgage  ...  - Google Chrome\\'']['windowTitleMortgage']) THEN\r\n        DISABLE Display.ShowMessageDialog.ShowMessage Title: $'''xx''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: False ButtonPressed=&gt; ButtonPressed4\r\n        WebAutomation.LaunchChrome.AttachToChromeByTitle TabTitle: $'''Mortgage Repayment Calculator | Westpac''' AttachTimeout: 5 TargetDesktop: $'''{\\\"DisplayName\\\":\\\"Local computer\\\",\\\"Route\\\":{\\\"ServerType\\\":\\\"Local\\\",\\\"ServerAddress\\\":\\\"\\\"},\\\"DesktopType\\\":\\\"local\\\"}''' BrowserInstance=&gt; Browser2\r\n    ELSE\r\n        WebAutomation.LaunchChrome.LaunchChrome Url: ConfigAsCustomObject['URL'] WindowState: WebAutomation.BrowserWindowState.Maximized ClearCache: False ClearCookies: False WaitForPageToLoadTimeout: 60 Timeout: 60 PiPUserDataFolderMode: WebAutomation.PiPUserDataFolderModeEnum.AutomaticProfile TargetDesktop: $'''{\\\"DisplayName\\\":\\\"Local computer\\\",\\\"Route\\\":{\\\"ServerType\\\":\\\"Local\\\",\\\"ServerAddress\\\":\\\"\\\"},\\\"DesktopType\\\":\\\"local\\\"}''' BrowserInstance=&gt; Browser2\r\n    END\r\n    **ENDREGION\r\n    **REGION Populate web form\r\n    Variables.ConvertJsonToCustomObject Json: WorkQueueItem.Value CustomObject=&gt; WQInput\r\n    ON ERROR\r\n        SET SystemException TO $'''JsonConversion Failed'''\r\n    END\r\n    **REGION Check input\r\n    SET LogList TO ['Main', '3', 'Check input']\r\n    CALL WriteToLog\r\n    IF (WQInput['Loan Amount'] = '' OR WQInput['Repayment Freq'] = '' OR WQInput['Loan Term'] = '') = $'''True''' THEN\r\n        Display.ShowMessageDialog.ShowMessage Title: $'''xxx''' Message: WQInput Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: False ButtonPressed=&gt; ButtonPressed2\r\n        SET SystemException TO $'''Check input: Input is Empty'''\r\n        CALL SystemException\r\n        GOTO 'End'\r\n    END\r\n    **ENDREGION\r\n    BLOCK SystemException\r\nON BLOCK ERROR all\r\nSET SystemException TO $'''system Exception:Failed to process the item'''\r\nCALL SystemException\r\nEND\r\n        SET LogList TO ['Main', '4', 'Processing queue item']\r\n        CALL WriteToLog\r\n        UIAutomation.FocusTextField TextField: appmask['Pane \\'Mortgage  ...  - Google Chrome\\'']['Edit \\'How much would you like to borrow?\\'']\r\n        DISABLE MouseAndKeyboard.SendKeys.FocusAndSendKeysByInstanceOrHandle WindowInstance: Browser2 TextToSend: $'''{Control}(A){Delete}''' DelayBetweenKeystrokes: 10 SendTextAsHardwareKeys: False\r\n        ON ERROR\r\n            SET SystemException TO $'''Couldn\\'t enter Loan amount '''\r\n            THROW ERROR\r\n        END\r\n        DISABLE MouseAndKeyboard.SendKeys.FocusAndSendKeysByInstanceOrHandle WindowInstance: Browser2 TextToSend: WQInput['Loan Amount'] DelayBetweenKeystrokes: 10 SendTextAsHardwareKeys: False\r\n        ON ERROR\r\n            SET SystemException TO $'''Couldn\\'t enter Loan amount '''\r\n            THROW ERROR\r\n        END\r\n        WebAutomation.PopulateTextField.PopulateTextFieldUsePhysicalKeyboard BrowserInstance: Browser2 Control: appmask['Web Page \\'h ... repayment/\\'']['LoanAmount'] Text: WQInput['Loan Amount'] Mode: WebAutomation.PopulateTextMode.Replace UnfocusAfterPopulate: True WaitForPageToLoadTimeout: 60\r\n        WAIT 5\r\n        WebAutomation.ExtractData.ExtractList BrowserInstance: Browser2 Control: $'''select[id=\\\"repaymentFrequency\\\"] &gt;option''' ExtractionParameters: {[$'''''', $'''Own Text''', $''''''] } PostProcessData: False TimeoutInSeconds: 60 ExtractedData=&gt; RepaymentFeqDataFromWebPage\r\n        LOOP FOREACH CurrentItem IN RepaymentFeqDataFromWebPage\r\n            WebAutomation.SetDropDownListValue.SetDropDownListValueByName BrowserInstance: Browser2 Control: appmask['Web Page \\'h ... repayment/\\'']['RepaymentFreq'] OptionNames: WQInput['Repayment Freq'] UseRegularExpression: False WaitForPageToLoadTimeout: 60\r\n        END\r\n        IF (WebAutomation.IfWebPageContains.WebPageDoesNotContainElement BrowserInstance: Browser2 Control: appmask['Web Page \\'h ... repayment/\\'']['LoanTermDropDown']) THEN\r\n            UIAutomation.Click.Click Element: appmask['Pane \\'Mortgage  ...  - Google Chrome\\' 2']['LoanTerm'] ClickType: UIAutomation.ClickType.LeftClick MousePositionRelativeToElement: UIAutomation.RectangleEdgePoint.MiddleCenter OffsetX: 0 OffsetY: 0\r\n        END\r\n        WAIT 5\r\n        IF (WebAutomation.IfWebPageContains.WebPageContainsElement BrowserInstance: Browser2 Control: appmask['Web Page \\'h ... repayment/\\'']['LoanTermDropDown']) THEN\r\n            WebAutomation.SetDropDownListValue.SetDropDownListValueByName BrowserInstance: Browser2 Control: appmask['Web Page \\'h ... repayment/\\'']['LoanTermDropDown'] OptionNames: $'''%WQInput['Loan Term']% years''' UseRegularExpression: False WaitForPageToLoadTimeout: 60\r\n            ON ERROR SetDropDownListValueError\r\n                SET BusinessException TO $'''Failed to set the selected option: %WQInput['Loan Term']% years'''\r\n                THROW ERROR\r\n            END\r\n        ELSE\r\n            SET BusinessException TO $'''Element not found'''\r\n        END\r\n        WAIT 2\r\n        WebAutomation.ExtractData.ExtractSingleValue BrowserInstance: Browser2 ExtractionParameters: {[$'''html &gt; body &gt; div:eq(1) &gt; div:eq(0) &gt; main &gt; div:eq(2) &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div:eq(1) &gt; div:eq(0) &gt; div:eq(2) &gt; div &gt; div &gt; div:eq(0)''', $'''Own Text''', $''''''] } TimeoutInSeconds: 60 ExtractedData=&gt; RepaymentValue\r\n    END\r\n    CALL UpdateQueueItem\r\n    LABEL 'End'\r\n    **ENDREGION\r\nEND\r\nCALL SystemException\r\nSET LogList TO $'''[\\'-----------------------------------------------------------------------------------------------\\']'''\r\nCALL WriteToLog\r\n**REGION Close Browser Window\r\nIF (UIAutomation.IfWindow.IsOpenByTitleClass Title: $'''Mortgage Repayment Calculator | Westpac - Google Chrome''' Class: $'''''') THEN\r\n    UIAutomation.CloseWindow.CloseByTitleClass Title: $'''Mortgage Repayment Calculator | Westpac - Google Chrome''' Class: $''''''\r\nEND\r\n**ENDREGION\r\n**ENDREGION\r\nFUNCTION UpdateQueueItem GLOBAL\r\n    SET LogList TO ['UpdateQueueItem', '5', 'Update queue item']\r\n    CALL WriteToLog\r\n    DISABLE Display.ShowMessageDialog.ShowMessage Message: $'''input:%WQInput['Loan Amount']%\r\nconfig:%ConfigAsCustomObject['MaxLoanAmount']%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: False ButtonPressed=&gt; ButtonPressed\r\n    BLOCK SystemException\r\nON BLOCK ERROR all\r\nCALL WriteToLog\r\nSET SystemException TO $'''failed to update'''\r\nEND\r\n        Text.ToNumber Text: WQInput['Loan Amount'] Number=&gt; NumLoanAmount\r\n        Text.ToNumber Text: ConfigAsCustomObject['MaxLoanAmount'] Number=&gt; NumMaxLoanAmount\r\n        IF NumLoanAmount &gt; NumMaxLoanAmount THEN\r\n            DISABLE Display.ShowMessageDialog.ShowMessage Message: $'''input:%WQInput['Loan Amount']%\r\nconfig:%ConfigAsCustomObject['MaxLoanAmount']%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: False ButtonPressed=&gt; ButtonPressed\r\n            WAIT 2\r\n            WorkQueues.UpdateWorkQueueItem.UpdateWithProcessingNotes WorkQueueItem: WorkQueueItem Status: WorkQueues.WorkQueueItemStatus.BusinessException ProcessingResult: $'''Business exception: The loan amount is more than 2 million'''\r\n            ON ERROR\r\n                CALL WriteToLog\r\n                THROW ERROR\r\n            END\r\n            SET RepaymentValue TO $'''%''%'''\r\n        ELSE\r\n            WorkQueues.UpdateWorkQueueItem.UpdateWithProcessingNotes WorkQueueItem: WorkQueueItem Status: WorkQueues.WorkQueueItemStatus.Processed ProcessingResult: $'''RepaymentValue: %RepaymentValue%'''\r\n            ON ERROR WorkQueueItemInputUpdateNotAllowedError\r\n                SET BusinessException TO WQInput\r\n            END\r\n            SET RepaymentValue TO $'''%''%'''\r\n            # Testing\r\n            DISABLE IF (UIAutomation.IfWindow.IsOpenByTitleClass Title: $'''RepaymentDetailsQueue - Excel''' Class: $'''''') THEN\r\n                DISABLE Excel.Attach DocumentName: $'''RepaymentDetailsQueue.xlsx''' Instance=&gt; ExcelInstance2\r\n            DISABLE ELSE\r\n                DISABLE Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: $'''C:\\\\Users\\\\2371644\\\\OneDrive - Cognizant\\\\Documents\\\\POC\\\\RepaymentDetailsQueue.xlsx''' Visible: False ReadOnly: False Instance=&gt; ExcelInstance\r\n                DISABLE Excel.GetFirstFreeRowOnColumn Instance: ExcelInstance Column: $'''E''' FirstFreeRowOnColumn=&gt; FirstFreeRowOnColumn\r\n                DISABLE Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: RepaymentValue Column: $'''E''' Row: FirstFreeRowOnColumn\r\n            ON ERROR\r\n                SET SystemException TO $'''Failed to update Repayment into exel'''\r\n                THROW ERROR\r\n            END\r\n                DISABLE Excel.CloseExcel.CloseAndSave Instance: ExcelInstance\r\n            ON ERROR SaveExcelError\r\n                SET SystemException TO $'''Failed to save excel update repayment'''\r\n                THROW ERROR\r\n            END\r\n            END\r\n        END\r\n    DISABLE END\r\nEND FUNCTION\r\nFUNCTION WriteToLog GLOBAL\r\n    DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=&gt; CurrentDateTime\r\n    Text.ConvertDateTimeToText.FromCustomDateTime DateTime: CurrentDateTime CustomFormat: $'''yyyy-MM-dd HH:mm:ss:fff''' Result=&gt; DateTime\r\n    Variables.MergeLists FirstList: [DateTime, WorkFlowName, SystemException, WQInput] SecondList: LogList OutputList=&gt; LogList\r\n    File.WriteToCSVFile.WriteCSVWithCustomSeparator VariableToWrite: LogList CSVFile: $'''%ConfigAsCustomObject['LogDir']%\\\\%WorkFlowName%.csv''' CsvFileEncoding: File.CSVEncoding.UTF8 IncludeColumnNames: False IfFileExists: File.IfFileExists.Append CustomColumnsSeparator: $''','''\r\n    ON ERROR\r\n        SET StatusErrorMessage TO $'''Failed to write log file,log file should be closed.'''\r\n    END\r\n    IF StatusErrorMessage &lt;&gt; $'''%''%''' THEN\r\n        WorkQueues.UpdateWorkQueueItem.UpdateWithProcessingNotes WorkQueueItem: WorkQueueItem Status: WorkQueues.WorkQueueItemStatus.ITException ProcessingResult: StatusErrorMessage\r\n        ON ERROR\r\n\r\n        END\r\n    END\r\nEND FUNCTION\r\nFUNCTION SystemException GLOBAL\r\n    SET LogList TO ['SystemException', '6', 'Update queue item with Exception']\r\n    CALL WriteToLog\r\n    IF SystemException &lt;&gt; $'''%''%''' THEN\r\n        WorkQueues.UpdateWorkQueueItem.UpdateWithProcessingNotes WorkQueueItem: WorkQueueItem Status: WorkQueues.WorkQueueItemStatus.ITException ProcessingResult: SystemException\r\n        ON ERROR\r\n            CALL WriteToLog\r\n            THROW ERROR\r\n        END\r\n    END\r\nEND FUNCTION\r\nFUNCTION Config GLOBAL\r\n    SET ConfigPath TO $'''C:\\\\Users\\\\2371644\\\\OneDrive - Cognizant\\\\Documents\\\\POC\\\\WestpacCalcConfig.xlsx'''\r\n    Scripting.RunVBScript.RunVBScript VBScriptCode: $'''Set objExcel = CreateObject(\\\"Excel.Application\\\")\r\nSet objWorkbook = objExcel.Workbooks.Open(\\\"%ConfigPath%\\\")\r\nSet objSheet = objWorkbook.Worksheets(\\\"config\\\")\r\n\r\nintRow = 2 \r\nstrOutput = \\\"\\\"\r\n\r\nDo While objSheet.Cells(intRow, 1).Value &lt;&gt; \\\"\\\"\r\n    strKey = objSheet.Cells(intRow, 1).Value\r\n    strValue = objSheet.Cells(intRow, 2).Value\r\n    strValue = Replace(strValue, \\\"\\\\\\\", \\\"\\\\\\\\\\\") \\'replace \\\\ with \\\\\\\\\r\n    strOutput = strOutput &amp; \\\"\\\"\\\"\\\" &amp; strKey &amp; \\\"\\\"\\\": \\\"\\\"\\\" &amp; strValue &amp; \\\"\\\"\\\",\\\"\r\n    intRow = intRow + 1\r\nLoop\r\n\r\nstrOutput = Left(strOutput, Len(strOutput) - 1) \\'remove the trailing comma\r\nstrOutput = \\\"{\\\" &amp; strOutput &amp; \\\"}\\\"\r\n\r\nWScript.Echo strOutput \\'output to the console\r\n\r\nobjWorkbook.Close False\r\nobjExcel.Quit''' ScriptOutput=&gt; ConfigAsJson ScriptError=&gt; ScriptError\r\n    Variables.ConvertJsonToCustomObject Json: ConfigAsJson CustomObject=&gt; ConfigAsCustomObject\r\nEND FUNCTION\r\n"</Definition>
+      <SchemaVersion>2022.07</SchemaVersion>
+      <Claims>[{"name":"workqueues.dequeue"},{"name":"selfheal"},{"name":"workqueues.items.update"}]</Claims>
+      <DesktopFlowModules>[]</DesktopFlowModules>
+      <PrimaryEntity>none</PrimaryEntity>
+      <LocalizedNames>
+        <LocalizedName languagecode="1033" description="Copy of - WestpacCalculator" />
+      </LocalizedNames>
+    </Workflow>
+  </Workflows>
+  <FieldSecurityProfiles></FieldSecurityProfiles>
+  <Templates />
+  <EntityMaps />
+  <EntityRelationships />
+  <OrganizationSettings />
+  <optionsets />
+  <CustomControls />
+  <EntityDataProviders />
+  <Languages>
+    <Language>1033</Language>
+  </Languages>
+</ImportExportXml>
